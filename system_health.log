@@ -1,0 +1,7 @@
+2025-11-29 23:27:09,785 - INFO - CPU: 0.0%, Memory: 39.2%, Disk: 26.8%, Processes: 108
+2025-11-29 23:32:47,346 - INFO - CPU: 0.0%, Memory: 38.4%, Disk: 26.8%, Processes: 108
+2025-11-29 23:36:03,012 - WARNING - High Memory usage detected: 39.3%
+2025-11-29 23:36:03,012 - WARNING - High Disk usage detected: 26.8%
+2025-11-29 23:36:03,013 - WARNING - High number of running processes: 107
+2025-11-29 23:36:03,013 - INFO - CPU: 1.0%, Memory: 39.3%, Disk: 26.8%, Processes: 107
+2025-11-29 23:39:08,139 - INFO - CPU: 0.0%, Memory: 39.2%, Disk: 26.8%, Processes: 107
